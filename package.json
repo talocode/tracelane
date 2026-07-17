@@ -1,0 +1,25 @@
+{
+  "name": "@talocode/tracelane",
+  "version": "0.1.0",
+  "description": "Agent run tracing — spans, tool calls, cost, and failure receipts for production agents",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": { "tracelane": "./dist/cli.js" },
+  "scripts": {
+    "build": "tsc",
+    "test": "tsx --test tests/**/*.test.ts",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "keywords": ["trace", "observability", "agents", "otel", "talocode", "mcp"],
+  "repository": { "type": "git", "url": "git+https://github.com/talocode/tracelane.git" },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "publishConfig": { "access": "public" },
+  "engines": { "node": ">=18" }
+}
